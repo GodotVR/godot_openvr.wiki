@@ -36,7 +36,7 @@ We initialize Godot OpenVR almost as normal, only with a few changes:
 1. Since we do not use the main Viewport, we don't change any Viewport settings here.
 2. We set the OpenVR library to "overlay" mode before initializing OpenVR.
 
-Create a new scene, which will become your main scene, and wite the following in it's script **_ready()** function:
+Create a new scene (which will become your main scene), attach a new script (GDScript), and wite the following in it's script **_ready()** function:
 
 ```GDScript
 # Get configuration object
