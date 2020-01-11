@@ -18,7 +18,38 @@ Overlays are implemented in Godot OpenVR as a GDNative script (it's basically li
 
 ### Create a new Godot project
 
+1. Open Godot, click **New Project** and give your project a nice name. In this example, I have used **Overlay Test**.
+2. Click **Browse** to choose a path where the project folder should be created in then click **Create Folder**.
+3. Then click **Create and Edit** to create your new project and open the editor.
+
+### Installing the Godot OpenVR module
+
+1. Create a folder named **addons** in your project's main folder.
+2. Download the Godot OpenVR repository's master branch, unpack it, and copy the **demos/addons/godot-openvr** folder to your **addons** folder, which now should look like:
+
+
+
 ### Initialize Godot OpenVR
+
+We initialize Godot OpenVR almost as normal, only with a few changes:
+
+1. Since we do not use the main Viewport, we don't change any Viewport settings here.
+2. We set the OpenVR library to "overlay" mode before initializing OpenVR.
+
+Create a new scene, which will become your main scene, and wite the following in it's script **_ready()** function:
+
+```GDScript
+# Get configuration object
+var OpenVRConfig = preload("res://addons/godot-openvr/OpenVRConfig.gdns").new()
+OpenVRConfig.set_application_type(2) # Set to OVERLAY MODE = 2, NORMAL MODE = 1
+OpenVRConfig.set_tracking_universe(1) # Set to SEATED MODE = 0, STANDING MODE = 1, RAW MODE = 2
+	
+# Find the OpenVR interface and initialise it
+var arvr_interface : ARVRInterface = ARVRServer.find_interface("OpenVR")
+
+if arvr_interface and arvr_interface.initialize():
+        pass
+```
 
 ### Attach the OpenVROverlay to a Viewport
 
