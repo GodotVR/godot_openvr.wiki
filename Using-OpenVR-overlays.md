@@ -22,12 +22,14 @@ Overlays are implemented in Godot OpenVR as a GDNative script (it's basically li
 2. Click **Browse** to choose a path where the project folder should be created in then click **Create Folder**.
 3. Then click **Create and Edit** to create your new project and open the editor.
 
+[[images/overlay_create_project.png]]
+
 ### Installing the Godot OpenVR module
 
 1. Create a folder named **addons** in your project's main folder.
 2. Download the Godot OpenVR repository's master branch, unpack it, and copy the **demos/addons/godot-openvr** folder to your **addons** folder, which now should look like:
 
-
+[[images/openvr_addon.png]]
 
 ### Initialize Godot OpenVR
 
