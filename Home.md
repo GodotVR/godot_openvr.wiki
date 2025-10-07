@@ -1,6 +1,6 @@
 # Welcome to the Godot OpenVR module documentation and wiki!
 
-This is still a work in progress, and help/suggestions are welcome of course!
+**Most of this content is currently out of date as we get the plugin ready to release version 2.0 with Godot 4.x support.**
 
 ## Getting the Godot OpenVR module
 
